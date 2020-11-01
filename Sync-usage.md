@@ -1,3 +1,5 @@
+_**-- Since 1.9.12 part of libGDX --**_
+
 How to use the Sync class:
 
 ```java
